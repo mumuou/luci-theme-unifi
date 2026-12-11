@@ -1,0 +1,1 @@
+    echo "内容差异  : $(git diff --stat upstream/main -- . ':!Makefile' 2>/dev/null 
